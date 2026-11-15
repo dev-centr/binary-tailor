@@ -1,5 +1,7 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
+:toclevels: 2
 
 ifdef::env-github[]
 ++++
@@ -14,6 +16,15 @@ One download. Host-shaped binary after delivery.<br />
 </div>
 ++++
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 = Binary Tailor
 
