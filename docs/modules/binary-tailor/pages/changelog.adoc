@@ -1,9 +1,24 @@
 = Changelog
+:changelog-scope: component
+:toclevels: 3
 
 == 2026-11-15
 
+=== README contents list
+
 * The README contents list now sits under the header inside the expander.
 
-== 2026-08-18 — v0.1.0
+== 2026-11-10
 
-* inspect, tailor, pack, assimilate, graft, memload.
+=== Registry readme
+
+* Version 0.1.1 publishes a root `README.md` so code.dlang.org can show the listing.
+
+== 2026-08-18
+
+=== Initial release (v0.1.0)
+
+* CLI: `inspect`, `tailor`, `pack`, `assimilate`, `graft`, `memload`.
+* Pack format: ZIP + `manifest.sdl` of native slices (one download, many kernels).
+* APE assimilate: decode embedded ELF `printf` octals and Mach-O `dd` windows from the first 8 KiB.
+* Links `macho-memload` for in-memory Mach-O mapping on Darwin.

@@ -54,7 +54,7 @@ dub build --compiler=ldc2
 
 == Changelog
 
-See `CHANGELOG.adoc`.
+See the published changelog at https://docs.devcentr.org/tools/binary-tailor/changelog/ (source: link:docs/modules/binary-tailor/pages/changelog.adoc[changelog.adoc]).
 
 == License
 
